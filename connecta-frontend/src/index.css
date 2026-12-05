@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body { font-family: 'Plus Jakarta Sans', system-ui, sans-serif; background: #F8FAFC; color: #0f172a; }
+
+@layer components {
+  .btn-primary { @apply inline-flex items-center justify-center gap-2 rounded-full bg-gradient-connecta px-6 py-3 font-semibold text-white shadow-connecta-md transition hover:bg-gradient-connecta-hover disabled:opacity-60; }
+  .btn-ghost { @apply inline-flex items-center justify-center gap-2 rounded-full border border-slate-200 bg-white px-5 py-2.5 font-medium text-slate-700 transition hover:border-connecta-purple-500 hover:text-connecta-purple-700; }
+  .input { @apply w-full rounded-2xl border border-slate-200 bg-white px-4 py-3 outline-none transition focus:border-connecta-purple-500 focus:ring-4 focus:ring-connecta-purple-100; }
+  .card { @apply rounded-3xl bg-white p-6 shadow-connecta-sm; }
+  .label { @apply mb-1.5 block text-sm font-semibold text-slate-700; }
+}
